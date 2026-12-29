@@ -1,0 +1,22 @@
+{
+  "retrieved_at_utc": "2026-12-29T13:57:36.580750+00:00",
+  "provider": "FRED CSV; underlying source: U.S. Energy Information Administration",
+  "series": {
+    "DCOILBRENTEU": {
+      "file": "data/raw/brent_daily.csv",
+      "rows": 4427,
+      "first_date": "2010-01-04",
+      "last_date": "2026-12-22",
+      "unit": "USD per barrel"
+    },
+    "DCOILWTICO": {
+      "file": "data/raw/wti_daily.csv",
+      "rows": 4427,
+      "first_date": "2010-01-04",
+      "last_date": "2026-12-22",
+      "unit": "USD per barrel"
+    }
+  },
+  "start_requested": "2010-01-01",
+  "end_requested": "latest available"
+}

@@ -1,0 +1,61 @@
+{
+  "train_start": "2010-01-04",
+  "train_end": "2023-08-04",
+  "test_start": "2023-08-07",
+  "test_end": "2026-12-21",
+  "train_rows": 3346,
+  "test_rows": 837,
+  "accuracy": 0.5149342891278376,
+  "precision": 0.5119363395225465,
+  "recall": 0.4650602409638554,
+  "f1": 0.48737373737373735,
+  "roc_auc": 0.5355735739165192,
+  "confusion_matrix": [
+    [
+      238,
+      184
+    ],
+    [
+      222,
+      193
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.5173913043478261,
+      "recall": 0.5639810426540285,
+      "f1-score": 0.5396825396825397,
+      "support": 422.0
+    },
+    "1": {
+      "precision": 0.5119363395225465,
+      "recall": 0.4650602409638554,
+      "f1-score": 0.48737373737373735,
+      "support": 415.0
+    },
+    "accuracy": 0.5149342891278376,
+    "macro avg": {
+      "precision": 0.5146638219351862,
+      "recall": 0.514520641808942,
+      "f1-score": 0.5135281385281385,
+      "support": 837.0
+    },
+    "weighted avg": {
+      "precision": 0.5146866324213135,
+      "recall": 0.5149342891278376,
+      "f1-score": 0.5137468730658694,
+      "support": 837.0
+    }
+  },
+  "features": [
+    "brent_return_1d",
+    "brent_return_5d",
+    "wti_return_1d",
+    "wti_return_5d",
+    "brent_volatility_20d",
+    "wti_volatility_20d",
+    "brent_minus_wti_usd"
+  ],
+  "model": "RandomForestClassifier",
+  "target": "direction of next observed trading-day Brent return"
+}

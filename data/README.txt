@@ -1,0 +1,1 @@
+The real historical CSVs are intentionally downloaded from the primary-source series when you run src/download_data.py. No synthetic or fabricated oil prices are bundled. The current file-generation environment could not access external data hosts.
